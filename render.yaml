@@ -1,0 +1,13 @@
+services
+  - name backend
+    rootDir Placement_backend
+    buildCommand npm install
+    startCommand node index.js
+    envVars
+      - key PORT
+        value 10000
+
+  - name frontend
+    rootDir Frontend
+    buildCommand npm install
+    staticPublishPath .
